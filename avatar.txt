@@ -1,5 +1,5 @@
 *Avatar Farm
-AvatarFarm:160.191.242.130:19128
+AvatarFarm:171.229.68.219:19128
 *Avatar Farm
-AvatarFarm:160.191.242.130:19128;
+AvatarFarm:171.229.68.219:19128;
 _
