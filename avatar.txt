@@ -1,5 +1,5 @@
 *Avatar Farm
 AvatarFarm:171.229.68.219:19128
-*Avatar Farm
+*Local
 Local:127.0.0.1:19128;
 _
